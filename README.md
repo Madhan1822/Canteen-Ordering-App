@@ -299,4 +299,4 @@ This project is developed as an academic final-year project for educational purp
 
 ---
 
-> Built with ❤️ by KCT CSE students
+> Built with ❤️ by KCT Student
